@@ -1,0 +1,105 @@
+/*
+Theme Name: X Blog Plus
+Template: x-blog
+Description: RTL stylesheet for X Blog Plus child theme. This file adds right-to-left language support for the child theme's custom styles.
+*/
+
+/* Import parent theme RTL styles */
+@import url("../x-blog/rtl.css");
+
+/* Child theme specific RTL adjustments */
+
+/* Top bar menu alignment */
+.topbar-menu {
+    float: left;
+}
+
+/* Top menu items */
+ul#top-menu li,
+.top-navigation ul li {
+    margin-left: 10px;
+    margin-right: 0;
+}
+
+/* Menu bar text alignment */
+.menu-bar.text-right .menu-main-menu-container {
+    text-align: left;
+}
+
+/* Navigation menu text alignment */
+nav#site-navigation ul a{
+    text-align: right;
+}
+
+/* Post meta spacing */
+.post-meta span {
+    margin-left: 5px;
+    margin-right: 0;
+}
+
+.post-meta i {
+    margin-left: 2px;
+    margin-right: 0;
+}
+
+/* List category positioning */
+.top-cat.post-meta.list-cat {
+    float: left;
+}
+
+.content-list a.more-link {
+    margin: -10px 0 0 0;
+}
+
+/* Footer widgets */
+section.footer-widget {
+    float: right;
+    margin: 0 0 15px 1.33%;
+}
+
+/* Grid item spacing */
+.xgrid-item:nth-child(3n+2) {
+    margin-left: 2%;
+    margin-right: 0;
+}
+
+/* Text alignment adjustments */
+.text-left {
+    text-align: right;
+}
+
+.text-right {
+    text-align: left;
+}
+
+/* Float adjustments for RTL */
+.alignleft {
+    float: right;
+    margin: 0 0 1.5em 1.5em;
+}
+
+.alignright {
+    float: left;
+    margin: 0 1.5em 1.5em 0;
+}
+
+/* Responsive RTL adjustments */
+@media only screen and (max-width: 991px) {
+    .list-img {
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .comment-navigation .nav-next, 
+    .posts-navigation .nav-next, 
+    .post-navigation .nav-next{
+        text-align: left; 
+    }
+    
+    .xgrid-item:nth-child(3n+2) {
+        margin-left: 0;
+        margin-right: 0;
+    }
+}

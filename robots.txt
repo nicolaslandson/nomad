@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nicolaslandson.github.io/nomad/sitemap.xml

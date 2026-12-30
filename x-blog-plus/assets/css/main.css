@@ -1,0 +1,817 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v7.0.29,
+* Autoprefixer: v9.7.6
+* Browsers: last 4 version
+*/
+
+html, body {
+    min-width: -webkit-fit-content;
+    min-width: -moz-fit-content;
+    min-width: fit-content;
+    width: 100%;
+    overflow-x: hidden;
+}
+body{
+    font-family: 'Lato', sans-serif;
+    font-size:16px;
+    font-weight: 400;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Roboto Slab', serif;
+    font-weight: 600;
+    letter-spacing: inherit;
+}
+input[type="checkbox"] {
+    display: inline-block;
+    width: auto;
+    margin-right: 5px;
+    vertical-align: middle;
+}
+main#main {
+    margin: 0;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-flow: row wrap;
+            flex-flow: row wrap;
+}
+
+.main-navigation ul li.hover{
+    opacity: 1;
+}
+.menu-bar.text-right .menu-main-menu-container {
+    text-align: right;
+}
+
+/*Topbar style*/
+.top-bar {
+    background: #000;
+    padding:5px 0;
+}
+
+.top-bar,
+.top-bar a {
+    color: #fff;
+    font-size: 14px;
+}
+.top-time {
+    display: inline-block;
+}
+
+.topbar-menu {
+    display: inline-block;
+    float: right;
+}
+.custom-logo-link {
+    display: block;
+}
+ul#top-menu,
+.top-navigation ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+ul#top-menu li,
+.top-navigation ul li {
+    display: inline-block;
+    margin-right: 10px;
+}
+a{
+    -webkit-transition: 0.5s;
+    -o-transition: 0.5s;
+    transition: 0.5s;
+}
+ul#top-menu li {
+    position: relative;
+}
+
+ul#top-menu li ul {
+    position: absolute;
+    top: 22px;
+    left: 0;
+    background: #000;
+    z-index: 99;
+    display: inline-block;
+    width: auto;
+    -webkit-transform: scale(0);
+        -ms-transform: scale(0);
+            transform: scale(0);
+    -webkit-transition: 0.5s;
+    -o-transition: 0.5s;
+    transition: 0.5s;
+    visibility: hidden;
+}
+
+ul#top-menu li ul li a {
+    padding: 10px 14px;
+    display: block;
+}
+
+ul#top-menu li ul li {
+    margin-right: 0;
+}
+
+ul#top-menu li:hover ul,
+ul#top-menu li.hover ul {
+    -webkit-transform: scale(1);
+        -ms-transform: scale(1);
+            transform: scale(1);
+    visibility: visible;
+}
+header.page-header {
+    text-align: center;
+}
+h1.entry-title {
+    text-transform: uppercase;
+    font-size: 36px;
+}
+h2.widget-title {
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-bottom: 1px solid #ededed;
+    padding-bottom: 5px;
+}
+.nav-links {
+    margin: 20px;
+}
+a.more-link{
+    padding: 10px 20px;
+    border-radius: 2px;
+}
+nav#site-navigation {
+    text-align: center;
+}
+nav#site-navigation ul a{
+    text-align: left;
+}
+.site-title {
+    line-height: 60px;
+}
+article .entry-content {
+    margin-top: 0;
+}
+.site-main article .entry-header {
+    padding: 5px 15px 0 15px;
+}
+.site-main article .content-list .entry-header {
+    padding: 0;
+}
+header.baby-head-img .no-header-img .site-branding {
+    position: inherit;
+    margin: 0;
+    padding: 30px 0;
+}
+.redmore-btn {
+    margin-bottom: 1.5em;
+    display: block;
+    text-align: center;
+}
+header.baby-head-img .site-branding{
+    background: transparent !important;
+}
+header.baby-head-img .site-branding
+.baby-head-img p.site-description{
+    color: inherit;
+}
+.baby-head-img p.site-description {
+    color: #000;
+    display: inline-block;
+    background: rgba(255,255,255,0.7);
+    padding: 10px 30px;
+    border-radius: 5px;
+}
+.hentry, .comments-area, 
+.site-main section, 
+.site-main .post-navigation, 
+.site-main .posts-navigation, 
+.paging-navigation, .widget, 
+.page-header {
+    background: #fff;
+    box-shadow: 0 0.2rem 2.8rem rgba(36,36,36,.1);
+    -webkit-box-shadow: 0 0.2rem 2.8rem rgba(36,36,36,.1);
+}
+.main-navigation ul li ul {
+    -webkit-transition: 0.5s;
+    -o-transition: 0.5s;
+    transition: 0.5s;
+}
+.main-navigation ul li a {
+    font-size: 16px;
+}
+.site-content .widget-area {
+    overflow: inherit;
+}
+.xgrid-item h2.entry-title {
+    font-size: 22px;
+}
+.xgrid-item span.comments-link {
+    display: block;
+}
+.xgrid-item .no-img {
+    min-height: 13px;
+    background: transparent;
+    margin-bottom: 10px;
+}
+.site-main article {
+    margin-bottom: 80px;
+}
+aside section.widget {
+    margin-bottom: 50px;
+}
+.entry-meta span a, .entry-footer span a{
+    font-size: inherit;
+}
+.post-meta span {
+    margin-right: 5px;
+}
+.post-meta, 
+.post-meta i, 
+.post-meta a {
+    font-size: 14px;
+    color: #888;
+}
+.post-meta a:hover {
+    color: #222;
+}
+.post-meta i {
+    margin-right: 2px;
+}
+.baby-feature-image {
+    margin-top: 0;
+}
+.site-main article{
+    padding: 0;
+}
+.image-hide {
+    height: 25px;
+    display: block;
+    width: 100%;
+    overflow: hidden;
+}
+.site-main .entry-header,
+.entry-summary,
+.site-main .entry-content{
+   padding: 30px;
+}
+.xgrid-item .entry-content {
+    padding: 20px 20px 10px;
+}
+.top-cat.post-meta.grid-cat {
+    padding: 0 20px;
+    text-align: center;
+}
+a.more-link{
+    -webkit-box-shadow:inherit;
+            box-shadow:inherit;
+    -webkit-transition: 0.5s;
+    -o-transition: 0.5s;
+    transition: 0.5s;
+    width:auto;
+    display: inline-block;
+}
+.widget ul li {
+    border-bottom: 1px solid #ededed;
+    padding: 6px 0;
+}
+.footer-widget-area {
+    overflow: hidden;
+    background: #ededed;
+    padding: 50px 0;
+}
+section.footer-widget {
+    width: 32%;
+    float: left;
+    margin: 0 1.33% 15px 0;
+    border: 1px solid #fff;
+}
+/*Content list style*/
+
+.site-main article.xgrid-item {
+    width: 32%;
+    margin-bottom: 30px;
+}
+
+.site-main .redmore-btn {
+    margin-bottom: 0;
+}
+
+.xgrid-item:nth-child(3n+2){
+    margin-left: 2%;
+    margin-right: 2%;
+}
+
+.xgrid-item .baby-feature-image {
+    max-height: 300px;
+    overflow: hidden;
+}
+.site-main .comment-navigation,
+.site-main .posts-navigation,
+.site-main .post-navigation {
+    width: 100%;
+}
+
+.site-main .comment-navigation .nav-links,
+.site-main .posts-navigation .nav-links, 
+.site-main .post-navigation .nav-links {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-flow: row wrap;
+            flex-flow: row wrap;
+}
+
+a.more-link:hover {
+    background: #ccc;
+    text-decoration: none;
+}
+.content-list .redmore-btn {
+    text-align: left;
+    display: inline-block;
+}
+.top-cat.post-meta.list-cat {
+    display: inline-block;
+    float: right;
+    margin-top: 8px;
+}
+.entry-meta.post-meta.list-meta {
+    margin-top: -12px;
+}
+
+.list-content .entry-content {
+    margin-top: 0;
+    padding: 0;
+}
+
+.content-list a.more-link {
+    border: inherit;
+    margin: -10px 0 0 0;
+    padding: 0;
+}
+
+.content-list a.more-link:hover {
+    background: inherit;
+}
+.footer-widget-area .widget {
+    -webkit-box-shadow: inherit;
+            box-shadow: inherit;
+    background: inherit;
+}
+.widget-footer .widget-items {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-flow: row wrap;
+            flex-flow: row wrap;
+}
+.footer-copyright a {
+    text-transform: lowercase;
+}
+/*Pagination style*/
+.pagination .nav-links a, .pagination .nav-links span {
+    border: 1px solid #ededed;
+    padding: 6px 11px;
+    box-shadow: 0 0.2rem 2.8rem rgba(36,36,36,.1);
+    -webkit-box-shadow: 0 0.2rem 2.8rem rgba(36,36,36,.1);
+}
+
+.pagination .nav-links a:hover, .pagination .nav-links .page-numbers.current {
+    background: #000;
+    color: #fff;
+}
+
+nav.navigation.pagination {
+    text-align: center;
+    display: block;
+    width: 100%;
+    overflow: hidden;
+}
+.tagcloud a {
+    border: 1px solid #ededed;
+}
+.comments-area {
+    display: block;
+    width: 100%;
+}
+@media only screen and (max-width: 991px) {
+    body{
+    font-size:16px;
+    line-height: 1.4
+    }
+    .site-main article {
+    margin-bottom: 50px;
+    }
+    aside section.widget {
+    margin-bottom: 30px;
+    }
+    .page-content, .entry-content, .entry-summary {
+    margin-top: 0;
+}
+a.more-link {
+    width: 130px;
+    font-size: 12px;
+}
+.card h2.entry-title {
+    font-size: 20px;
+}
+.site-main article.card .entry-header {
+    padding: 30px 10px 0 10px;
+}
+.site-main article.card .entry-content {
+    padding: 30px 15px;
+}
+    .list-img {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 10px;
+    }
+    .list-content {
+    display: inline-block;
+    width: 100%;
+    vertical-align: top;
+    padding:10px;
+    }
+
+
+
+}
+@media only screen and (max-width: 768px) {
+    header.baby-head-img .no-header-img .site-branding {
+    padding: 20px 0;
+    }
+    .site-main article.xgrid-item {
+    width: 100%;
+    float: left;
+    min-height: inherit;
+    margin-bottom: 20px;
+    }
+    section.footer-widget {
+        width:100% !important;
+    }
+    section.footer-widget {
+        margin: 0 0 15px !important;
+    }
+    .xgrid-item:nth-child(3n+2){
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .xgrid-item .baby-feature-image img {
+    height: auto;
+    }
+    a.more-link {
+    width: inherit;
+    font-size: inherit;
+    }
+    .top-bar{
+    display: none;
+    }
+    header.baby-head-img .site-branding {
+    padding: 10px;
+    }
+    .site-title {
+    font-size: 35px;
+    }
+    .baby-head-img p.site-description{
+        padding: 10px 18px;
+        margin-top: -10px;
+    }
+    .comment-navigation .nav-previous, 
+    .posts-navigation .nav-previous, 
+    .post-navigation .nav-previous{
+        width:100%;
+        float: inherit;
+    }
+    .comment-navigation .nav-next, 
+    .posts-navigation .nav-next, 
+    .post-navigation .nav-next{
+        width:100%;
+        float: inherit;
+        text-align: right; 
+    }
+}
+
+/* ==========================================================================
+   Header Logo & Navigation Spacing Rule (wp-theme-updater Rule #7 & #10)
+   Prevents logo/menu collision & prevents menu items from breaking words vertically.
+   ========================================================================== */
+.site-branding,
+.header-img,
+.site-title,
+.custom-logo-link {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.site-branding .custom-logo {
+  max-height: 80px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Rule #9: Blog list spacing & inline badges */
+.post-list .post-thumb,
+.entry-list .post-thumb {
+  margin-right: 20px;
+}
+
+.main-btn,
+.read-more,
+.more-link,
+.post-categories a,
+.cat-links a,
+.entry-footer a {
+  align-self: flex-start !important;
+  width: auto !important;
+  max-width: max-content !important;
+  display: inline-block !important;
+}
+
+/* ==========================================================================
+   Universal Container Fluid Centering & Viewport Overflow Protection
+   Ensures safe left & right padding on mobile/tablet/desktop, perfect centering,
+   and prevents content from touching or getting cut off at screen edges.
+   ========================================================================== */
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+#page {
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100%;
+}
+
+.baby-container,
+.container {
+  width: 100% !important;
+  max-width: 1170px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 20px !important;
+  padding-right: 20px !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 767px) {
+  .baby-container,
+  .container {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+    box-sizing: border-box !important;
+  }
+}
+
+/* ==========================================================================
+   Desktop Navigation Flex-Flow, Centering & Container Padding (Rule #10)
+   Prevents menu items from breaking words vertically, centers navigation,
+   and ensures safe container padding on left & right.
+   ========================================================================== */
+.menu-bar,
+.xmenu-bar {
+  width: 100%;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.menu-bar .baby-container,
+.menu-bar .container,
+.menu-bar .menu-inner,
+.xmenu-bar .container {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  max-width: 1170px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 20px !important;
+  padding-right: 20px !important;
+  box-sizing: border-box !important;
+}
+
+.menu-bar nav#site-navigation,
+.menu-bar .main-navigation,
+.xmenu-bar nav#site-navigation,
+.xmenu-bar .main-navigation {
+  margin: 0 auto !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: auto !important;
+  max-width: 100% !important;
+  text-align: center !important;
+}
+
+@media (min-width: 992px) {
+  .menu-bar #baby-menu,
+  .menu-bar .baby-menu,
+  .xmenu-bar #primary-menu,
+  .main-navigation ul,
+  #baby-menu,
+  .baby-menu,
+  #primary-menu,
+  .navbar-nav {
+    display: flex !important;
+    flex-flow: row wrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    list-style: none !important;
+    text-align: center !important;
+  }
+
+  .baby-menu > li,
+  #baby-menu > li,
+  #primary-menu > li,
+  .main-navigation ul > li,
+  .menu-bar nav > ul > li {
+    flex-shrink: 0 !important;
+    white-space: nowrap !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+    float: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .baby-menu > li > a,
+  #baby-menu > li > a,
+  #primary-menu > li > a,
+  .main-navigation ul > li > a,
+  .menu-bar nav > ul > li > a,
+  .nav-link {
+    white-space: nowrap !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+    display: block !important;
+  }
+
+  /* Submenus maintain vertical column flow */
+  .baby-menu ul,
+  #baby-menu ul,
+  #primary-menu ul,
+  .main-navigation ul ul,
+  .dropdown-menu {
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    text-align: left !important;
+  }
+
+  .baby-menu ul > li > a,
+  #baby-menu ul > li > a,
+  #primary-menu ul > li > a,
+  .main-navigation ul ul > li > a {
+    white-space: nowrap !important;
+  }
+
+  /* Hide mobile elements on desktop */
+  #wsm-menu,
+  .mobile-menu-bar,
+  #mobile-menu-panel,
+  #mobile-menu-overlay {
+    display: none !important;
+  }
+}
+
+/* ==========================================================================
+   Responsive Grid & Content Row Layout (Rule #11)
+   Wraps two-column content cleanly on mobile/tablet and makes cards 100% width.
+   ========================================================================== */
+@media screen and (max-width: 991px) {
+  .content-row {
+    display: flex !important;
+    flex-direction: column !important;
+    flex-wrap: wrap !important;
+    width: 100% !important;
+    gap: 30px !important;
+  }
+
+  .content-area,
+  .site-content .widget-area,
+  #primary,
+  #secondary {
+    width: 100% !important;
+    max-width: 100% !important;
+    float: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  .site-main article.xgrid-item,
+  .site-main article {
+    width: 100% !important;
+    max-width: 100% !important;
+    float: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    box-sizing: border-box !important;
+  }
+}
+
+/* ==========================================================================
+   Sidebar Widget List Item Spacing Optimization (Clean & Compact)
+   Eliminates excessive margin-top/bottom and gap on sidebar list items.
+   ========================================================================== */
+#secondary .widget ul,
+#secondary .widget ol,
+.widget-area .widget ul,
+.widget-area .widget ol,
+aside.widget-area ul,
+aside.widget-area ol,
+.widget_block ul,
+.widget_block ol {
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+#secondary .widget ul li,
+#secondary .widget ol li,
+.widget-area .widget ul li,
+.widget-area .widget ol li,
+aside.widget-area ul li,
+aside.widget-area ol li,
+.widget_block ul li,
+.widget_block ol li,
+:root :where(.widget-area .is-layout-flow) > li,
+:root :where(#secondary .is-layout-flow) > li,
+:root :where(.widget .is-layout-flow) > li,
+.widget-area .wp-block-latest-posts > li,
+.widget-area .wp-block-archives > li,
+.widget-area .wp-block-categories > li,
+.widget-area .wp-block-latest-comments > li {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  margin-block-start: 4px !important;
+  margin-block-end: 4px !important;
+  padding: 6px 0 !important;
+  line-height: 1.45 !important;
+  border-bottom: 1px solid #ededed !important;
+}
+
+#secondary .widget ul li:last-child,
+#secondary .widget ol li:last-child,
+.widget-area .widget ul li:last-child,
+.widget-area .widget ol li:last-child,
+aside.widget-area ul li:last-child,
+aside.widget-area ol li:last-child,
+.widget_block ul li:last-child,
+.widget_block ol li:last-child,
+:root :where(.widget-area .is-layout-flow) > li:last-child,
+:root :where(#secondary .is-layout-flow) > li:last-child,
+:root :where(.widget .is-layout-flow) > li:last-child {
+  border-bottom: none !important;
+  margin-block-end: 0 !important;
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+#secondary .widget ul li a,
+#secondary .widget ol li a,
+.widget-area .widget ul li a,
+.widget-area .widget ol li a,
+aside.widget-area ul li a,
+aside.widget-area ol li a {
+  display: inline !important;
+  line-height: 1.45 !important;
+  word-break: normal !important;
+}
+
+/* Universal mobile suppression of legacy navbar toggle & slicknav & old bars (Rule #8) */
+@media screen and (max-width: 991px) {
+  .slicknav_menu,
+  .slicknav_btn,
+  .slicknav_nav,
+  .menu-toggle:not(#mmenu-btn),
+  button.menu-toggle:not(#mmenu-btn),
+  .mmenu-hide,
+  .xmenu-bar,
+  .menu-bar,
+  #masthead .menu-bar,
+  nav#site-navigation,
+  .main-navigation:not(#mobile-navigation),
+  #masthead .site-branding:not(.mobile-topbar-logo) {
+    display: none !important;
+  }
+  #wsm-menu.mobile-menu-bar {
+    display: block !important;
+  }
+}
