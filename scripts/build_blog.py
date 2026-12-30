@@ -55,7 +55,7 @@ MENU = [
     ("Еда", "category/food/index.html"),
     ("Вальядолид", "category/valladolid/index.html"),
     ("Статьи", "category/articles/index.html"),
-    ("О канале", "about/index.html"),
+    ("Обо мне", "about/index.html"),
 ]
 HASHTAG_RE = re.compile(r"#([A-Za-zА-Яа-яЁё0-9_]+)")
 
@@ -202,7 +202,7 @@ def layout(
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{rel(page, "css/style.css")}?v=10">
+  <link rel="stylesheet" href="{rel(page, "css/style.css")}?v=11">
   {extra_head}
 </head>
 <body>
@@ -213,7 +213,7 @@ def layout(
         <div>Блог о жизни в Испании</div>
         <div class="topbar-menu">
           <a href="{CHANNEL_URL}" target="_blank" rel="noopener noreferrer">Telegram</a>
-          <a href="{rel(page, "about/index.html")}">О канале</a>
+          <a href="{rel(page, "about/index.html")}">Обо мне</a>
         </div>
       </div>
     </div>
@@ -565,13 +565,14 @@ def build_about(articles: list[dict], category_counts: dict[str, int]) -> None:
 <main id="main" class="site-main">
   <article class="single-post hentry">
     <header class="entry-header">
-      <h1 class="entry-title">О канале</h1>
+      <h1 class="entry-title">Обо мне</h1>
     </header>
     <div class="entry-content">
       <p>Меня зовут Николай. Осенью 2024 года мы с женой переехали в Испанию, почти два года прожили в Севилье, летом 2026 переехали в Вальядолид.</p>
       <p>Здесь собраны записи канала «Будни номада»: поездки, маршруты, города, кафе, цены, прогулки и наблюдения о жизни в Испании. Даты публикаций сохранены такими же, как в Telegram.</p>
       <p>Канал: <a href="{CHANNEL_URL}" target="_blank" rel="noopener noreferrer">t.me/rutinanomad</a></p>
       <p>Консультации по переезду: <a href="https://t.me/rutinanomada" target="_blank" rel="noopener noreferrer">t.me/rutinanomada</a></p>
+      <div class="gallery about-photo"><img src="{rel(page, "media/aboutme.webp")}" alt="Николай" width="960" height="1280" loading="lazy"></div>
     </div>
   </article>
 </main>
@@ -580,7 +581,7 @@ def build_about(articles: list[dict], category_counts: dict[str, int]) -> None:
         ROOT / page,
         layout(
             page,
-            f"О канале | {SITE_NAME}",
+            f"Обо мне | {SITE_NAME}",
             SITE_TAGLINE,
             body,
             articles,
